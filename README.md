@@ -47,8 +47,8 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `thesvg` |
-| Icons | 3,811 |
-| Deprecated icons | 1 (hidden by Iconify, still rendered) |
+| Icons | 3,846 |
+| Deprecated icons | 2 (hidden by Iconify, still rendered) |
 | Author | [thesvg.org](https://github.com/glincker/thesvg) |
 | License | [MIT](https://github.com/glincker/thesvg/blob/main/LICENSE) (`MIT`) |
 | Category | Logos |

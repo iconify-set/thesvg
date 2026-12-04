@@ -22,6 +22,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:1and1 */
     case _1and1 = 'thesvg:1and1';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:1c */
+    case _1c = 'thesvg:1c';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:1dot1dot1dot1 */
     case _1dot1dot1dot1 = 'thesvg:1dot1dot1dot1';
 
@@ -67,7 +70,10 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:7zip */
     case _7zip = 'thesvg:7zip';
 
-    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:99designs */
+    /**
+     * @deprecated Iconify removed this icon from the set but still serves it.
+     * @see https://icones.js.org/collection/thesvg?icon=thesvg:99designs
+     */
     case _99designs = 'thesvg:99designs';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:9gag */
@@ -393,6 +399,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:alpha-vantage */
     case AlphaVantage = 'thesvg:alpha-vantage';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:alphaxiv */
+    case Alphaxiv = 'thesvg:alphaxiv';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:alpine-linux */
     case AlpineLinux = 'thesvg:alpine-linux';
@@ -799,6 +808,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:askverdict-ai */
     case AskverdictAi = 'thesvg:askverdict-ai';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:aspire */
+    case Aspire = 'thesvg:aspire';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:assemblyai */
     case Assemblyai = 'thesvg:assemblyai';
 
@@ -1056,6 +1068,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:battledotnet */
     case Battledotnet = 'thesvg:battledotnet';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:bayerischerrundfunk */
+    case Bayerischerrundfunk = 'thesvg:bayerischerrundfunk';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:bazel */
     case Bazel = 'thesvg:bazel';
@@ -1366,6 +1381,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:broadcom */
     case Broadcom = 'thesvg:broadcom';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:browserslist */
+    case Browserslist = 'thesvg:browserslist';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:browserstack */
     case Browserstack = 'thesvg:browserstack';
 
@@ -1500,6 +1518,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:camunda */
     case Camunda = 'thesvg:camunda';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:canadapost */
+    case Canadapost = 'thesvg:canadapost';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:canonical */
     case Canonical = 'thesvg:canonical';
@@ -2401,6 +2422,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:dazn */
     case Dazn = 'thesvg:dazn';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:dbdiagramdotio */
+    case Dbdiagramdotio = 'thesvg:dbdiagramdotio';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:dbeaver */
     case Dbeaver = 'thesvg:dbeaver';
 
@@ -2553,6 +2577,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:dictionarydotcom */
     case Dictionarydotcom = 'thesvg:dictionarydotcom';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:diesel */
+    case Diesel = 'thesvg:diesel';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:dify */
     case Dify = 'thesvg:dify';
@@ -2817,6 +2844,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:ebox */
     case Ebox = 'thesvg:ebox';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:echo */
+    case Echo = 'thesvg:echo';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:eclipse-adoptium */
     case EclipseAdoptium = 'thesvg:eclipse-adoptium';
@@ -3721,6 +3751,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:gitbook */
     case Gitbook = 'thesvg:gitbook';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:gitcliff */
+    case Gitcliff = 'thesvg:gitcliff';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:gitcode */
     case Gitcode = 'thesvg:gitcode';
 
@@ -3861,6 +3894,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:godot-engine */
     case GodotEngine = 'thesvg:godot-engine';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:godox */
+    case Godox = 'thesvg:godox';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:gofundme */
     case Gofundme = 'thesvg:gofundme';
@@ -4255,6 +4291,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:happycow */
     case Happycow = 'thesvg:happycow';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:haproxy */
+    case Haproxy = 'thesvg:haproxy';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:harbor */
     case Harbor = 'thesvg:harbor';
 
@@ -4543,6 +4582,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:hyperx */
     case Hyperx = 'thesvg:hyperx';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:hypit */
+    case Hypit = 'thesvg:hypit';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:hypothesis */
     case Hypothesis = 'thesvg:hypothesis';
 
@@ -4656,6 +4698,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:imgur */
     case Imgur = 'thesvg:imgur';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:imhex */
+    case Imhex = 'thesvg:imhex';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:immer */
     case Immer = 'thesvg:immer';
@@ -4875,6 +4920,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:iveco */
     case Iveco = 'thesvg:iveco';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:izzyondroid */
+    case Izzyondroid = 'thesvg:izzyondroid';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:jabber */
     case Jabber = 'thesvg:jabber';
@@ -6130,6 +6178,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:mermaid */
     case Mermaid = 'thesvg:mermaid';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:meson */
+    case Meson = 'thesvg:meson';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:messenger */
     case Messenger = 'thesvg:messenger';
 
@@ -6265,6 +6316,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:miro */
     case Miro = 'thesvg:miro';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:miseenplace */
+    case Miseenplace = 'thesvg:miseenplace';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:misskey */
     case Misskey = 'thesvg:misskey';
 
@@ -6378,6 +6432,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:moodle */
     case Moodle = 'thesvg:moodle';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:moonlight */
+    case Moonlight = 'thesvg:moonlight';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:moonrepo */
     case Moonrepo = 'thesvg:moonrepo';
@@ -6919,6 +6976,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:obtainium */
     case Obtainium = 'thesvg:obtainium';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:ocado */
+    case Ocado = 'thesvg:ocado';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:ocaml */
     case Ocaml = 'thesvg:ocaml';
 
@@ -6964,6 +7024,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:odysee */
     case Odysee = 'thesvg:odysee';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:offsec */
+    case Offsec = 'thesvg:offsec';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:oh-dear */
     case OhDear = 'thesvg:oh-dear';
 
@@ -7008,6 +7071,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:onstar */
     case Onstar = 'thesvg:onstar';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:oomol */
+    case Oomol = 'thesvg:oomol';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:opel */
     case Opel = 'thesvg:opel';
@@ -7158,6 +7224,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:openvpn */
     case Openvpn = 'thesvg:openvpn';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:openvsx */
+    case Openvsx = 'thesvg:openvsx';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:openwebui */
     case Openwebui = 'thesvg:openwebui';
@@ -7395,6 +7464,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:paypal */
     case Paypal = 'thesvg:paypal';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:paypay */
+    case Paypay = 'thesvg:paypay';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:paysafe */
     case Paysafe = 'thesvg:paysafe';
@@ -8932,6 +9004,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:sequelize */
     case Sequelize = 'thesvg:sequelize';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:serpapi */
+    case Serpapi = 'thesvg:serpapi';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:servbay */
     case Servbay = 'thesvg:servbay';
 
@@ -9226,11 +9301,17 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:sonatype */
     case Sonatype = 'thesvg:sonatype';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:sonatypenexus */
+    case Sonatypenexus = 'thesvg:sonatypenexus';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:songkick */
     case Songkick = 'thesvg:songkick';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:songoda */
     case Songoda = 'thesvg:songoda';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:songsterr */
+    case Songsterr = 'thesvg:songsterr';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:sonicwall */
     case Sonicwall = 'thesvg:sonicwall';
@@ -9424,6 +9505,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:stadia */
     case Stadia = 'thesvg:stadia';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:stadler */
+    case Stadler = 'thesvg:stadler';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:staffbase */
     case Staffbase = 'thesvg:staffbase';
 
@@ -9612,6 +9696,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:sumo-logic */
     case SumoLogic = 'thesvg:sumo-logic';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:sumup */
+    case Sumup = 'thesvg:sumup';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:suno */
     case Suno = 'thesvg:suno';
@@ -10186,6 +10273,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:traefik-proxy */
     case TraefikProxy = 'thesvg:traefik-proxy';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:trafficdotcv */
+    case Trafficdotcv = 'thesvg:trafficdotcv';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:trailforks */
     case Trailforks = 'thesvg:trailforks';
 
@@ -10606,6 +10696,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:vega */
     case Vega = 'thesvg:vega';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:vegaaltair */
+    case Vegaaltair = 'thesvg:vegaaltair';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:vegas */
     case Vegas = 'thesvg:vegas';
 
@@ -10647,6 +10740,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:vfairs */
     case Vfairs = 'thesvg:vfairs';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:vgen */
+    case Vgen = 'thesvg:vgen';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:viadeo */
     case Viadeo = 'thesvg:viadeo';
@@ -10800,6 +10896,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:vrchat */
     case Vrchat = 'thesvg:vrchat';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:vrr */
+    case Vrr = 'thesvg:vrr';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:vsco */
     case Vsco = 'thesvg:vsco';
@@ -11131,6 +11230,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:writedotas */
     case Writedotas = 'thesvg:writedotas';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:writeupcafe */
+    case Writeupcafe = 'thesvg:writeupcafe';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:wwe */
     case Wwe = 'thesvg:wwe';
 
@@ -11244,6 +11346,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:yapi-kredi */
     case YapiKredi = 'thesvg:yapi-kredi';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:yara */
+    case Yara = 'thesvg:yara';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:yarn */
     case Yarn = 'thesvg:yarn';
@@ -11380,6 +11485,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:zensar */
     case Zensar = 'thesvg:zensar';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:zensical */
+    case Zensical = 'thesvg:zensical';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:zero */
     case Zero = 'thesvg:zero';
 
@@ -11412,6 +11520,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:zilch */
     case Zilch = 'thesvg:zilch';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:zilliz */
+    case Zilliz = 'thesvg:zilliz';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:zillow */
     case Zillow = 'thesvg:zillow';
