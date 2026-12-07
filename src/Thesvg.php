@@ -436,6 +436,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:amul */
     case Amul = 'thesvg:amul';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:amux-ai */
+    case AmuxAi = 'thesvg:amux-ai';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:ana */
     case Ana = 'thesvg:ana';
 
@@ -3417,6 +3420,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:flux-black-forest-labs */
     case FluxBlackForestLabs = 'thesvg:flux-black-forest-labs';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:fluxer */
+    case Fluxer = 'thesvg:fluxer';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:flydotio */
     case Flydotio = 'thesvg:flydotio';
