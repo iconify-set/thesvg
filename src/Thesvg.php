@@ -2662,6 +2662,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:docker */
     case Docker = 'thesvg:docker';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:docker-new */
+    case DockerNew = 'thesvg:docker-new';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:docsdotrs */
     case Docsdotrs = 'thesvg:docsdotrs';
 
