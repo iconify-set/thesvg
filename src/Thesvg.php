@@ -718,6 +718,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:appwrite */
     case Appwrite = 'thesvg:appwrite';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:appwrite-legacy */
+    case AppwriteLegacy = 'thesvg:appwrite-legacy';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:aqua */
     case Aqua = 'thesvg:aqua';
 
@@ -2260,6 +2263,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:csdn */
     case Csdn = 'thesvg:csdn';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:csharp */
+    case Csharp = 'thesvg:csharp';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:css */
     case Css = 'thesvg:css';
 
@@ -2661,6 +2667,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:docker */
     case Docker = 'thesvg:docker';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:docker-legacy */
+    case DockerLegacy = 'thesvg:docker-legacy';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:docker-new */
     case DockerNew = 'thesvg:docker-new';
@@ -6679,6 +6688,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:netlify */
     case Netlify = 'thesvg:netlify';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:netlify-legacy */
+    case NetlifyLegacy = 'thesvg:netlify-legacy';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:nette */
     case Nette = 'thesvg:nette';
 
@@ -7951,6 +7963,9 @@ enum Thesvg: string
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:prisma */
     case Prisma = 'thesvg:prisma';
 
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:prisma-legacy */
+    case PrismaLegacy = 'thesvg:prisma-legacy';
+
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:prismic */
     case Prismic = 'thesvg:prismic';
 
@@ -8094,6 +8109,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:pydantic */
     case Pydantic = 'thesvg:pydantic';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:pydantic-legacy */
+    case PydanticLegacy = 'thesvg:pydantic-legacy';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:pydanticai */
     case Pydanticai = 'thesvg:pydanticai';
@@ -11334,6 +11352,9 @@ enum Thesvg: string
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:yabai */
     case Yabai = 'thesvg:yabai';
+
+    /** @see https://icones.js.org/collection/thesvg?icon=thesvg:yadisk */
+    case Yadisk = 'thesvg:yadisk';
 
     /** @see https://icones.js.org/collection/thesvg?icon=thesvg:yale */
     case Yale = 'thesvg:yale';
